@@ -1,2 +1,3 @@
 Welcome to the logical-problems wiki!
-test page implement for project setup and code status
+
+test page implementation for project setup and code status
